@@ -24,8 +24,8 @@ Before running this project, make sure you have the following installed:
 2. **npm** (Node Package Manager, comes with Node.js)  
    - Check installation:
      
-     node -v
-     npm -v
+   Run: node -v
+   Run: npm -v
      
 3. **Angular CLI** (to serve and build the app)  
    
