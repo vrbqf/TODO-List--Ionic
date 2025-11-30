@@ -1,0 +1,13 @@
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+ion-item {
+  --inner-padding-start: 0.5rem;
+  --inner-padding-end: 0.5rem;
+}
+
+ion-label {
+  font-size: 0.9rem;
+}
